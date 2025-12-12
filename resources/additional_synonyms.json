@@ -1,0 +1,96 @@
+{
+	"AC": {
+		"tag": "n",
+		"sinonim": [
+			"pendingin",
+			"ac",
+			"ac ruangan",
+			"alat pendingin",
+			"penyejuk",
+			"penyejuk udara",
+			"penyejuk ruangan",
+			"pendingin ruangan",
+			"air conditioner",
+			"ac mati",
+			"ac rusak",
+			"ac bocor",
+			"ac ga dingin",
+			"ac gak dingin",
+			"ac tidak nyala"
+		]
+	},
+	"Rusak": {
+		"tag": "v",
+		"sinonim": [
+			"mati",
+			"tidak nyala",
+			"gak nyala",
+			"ga nyala",
+			"tidak berfungsi",
+			"bocor",
+			"bermasalah",
+			"error",
+			"macet",
+			"tidak dingin",
+			"gak dingin",
+			"ga dingin",
+			"ngadat",
+			"rusaknya",
+			"trouble"
+		]
+	},
+	"Parkir": {
+		"tag": "n",
+		"sinonim": [
+			"tempat kendaraan",
+			"area parkir",
+			"tempat parkir",
+			"lahan parkir",
+			"parkiran",
+			"spot parkir",
+			"lokasi parkir",
+			"parkiran penuh",
+			"parkir sempit",
+			"parkir jauh"
+		]
+	},
+	"Wifi": {
+		"tag": "n",
+		"sinonim": [
+			"wifi",
+			"wi-fi",
+			"wi fi",
+			"internet kampus",
+			"jaringan",
+			"koneksi internet",
+			"koneksi wifi",
+			"wifi lemot",
+			"wifi putus",
+			"jaringan lemot"
+		]
+	},
+	"Toilet": {
+		"tag": "n",
+		"sinonim": ["toilet", "kamar mandi", "wc", "wc kampus", "toilet kotor", "toilet rusak", "wc mampet"]
+	},
+	"Lampu": {
+		"tag": "n",
+		"sinonim": ["lampu", "penerangan", "bohlam", "lampunya mati", "lampu rusak", "gelap", "tidak terang"]
+	},
+	"Kursi": {
+		"tag": "n",
+		"sinonim": ["kursi", "bangku", "tempat duduk", "kursinya rusak", "kursinya patah"]
+	},
+	"Dosen": {
+		"tag": "n",
+		"sinonim": ["pengajar", "guru", "dosen", "pengampu", "pembimbing", "lecturer"]
+	},
+	"Nilai": {
+		"tag": "n",
+		"sinonim": ["nilai", "grade", "skor", "hasil belajar", "penilaian"]
+	},
+	"Ujian": {
+		"tag": "n",
+		"sinonim": ["ujian", "tes", "soal", "test", "evaluasi"]
+	}
+}

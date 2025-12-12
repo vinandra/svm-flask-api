@@ -1,0 +1,63 @@
+{
+	"Sarana Prasarana": {
+		"departemen": "Bagian Fasilitas / Sarana Prasarana",
+		"sub_labels": {
+			"AC": ["AC Rusak", "AC Tidak Dingin", "AC Bocor", "AC Mati", "AC Tidak Nyala"],
+			"Parkir": ["Parkir Sempit", "Parkir Tidak Aman", "Parkir Jauh", "Parkiran Penuh"],
+			"Toilet": ["Toilet Kotor", "Toilet Rusak", "WC Mampet", "Kamar Mandi Kotor"],
+			"Wifi": ["Wifi Lemot", "Wifi Tidak Terhubung", "Jaringan Lemot", "Internet Putus"],
+			"Lampu": ["Lampu Mati", "Lampu Rusak", "Penerangan Kurang", "Ruang Gelap"],
+			"Kursi": ["Kursi Rusak", "Bangku Patah", "Tempat Duduk Kurang"],
+			"Ruang Kelas": ["Ruang Kelas Kotor", "Ventilasi Buruk", "Atap Bocor"],
+			"Kebersihan": ["Ruang Kotor", "Sampah Menumpuk", "Kurang Petugas Kebersihan"],
+			"Keamanan": ["CCTV Tidak Berfungsi", "Kurang Satpam", "Area Tidak Aman"],
+			"Lainnya": []
+		}
+	},
+	"Pendidikan": {
+		"departemen": "Akademik",
+		"sub_labels": {
+			"Dosen": ["Dosen Tidak Hadir", "Dosen Kurang Interaktif", "Dosen Terlambat", "Penjelasan Tidak Jelas"],
+			"Materi": ["Materi Sulit Dipahami", "Materi Tidak Lengkap", "Materi Tidak Sesuai"],
+			"Nilai": ["Nilai Tidak Masuk", "Nilai Terlambat", "Nilai Tidak Sesuai", "Kesalahan Nilai"],
+			"Ujian": ["Soal Sulit", "Waktu Kurang", "Jadwal Ujian Tidak Tepat"],
+			"Tugas": ["Tugas Terlalu Banyak", "Batas Waktu Singkat", "Instruksi Tidak Jelas"],
+			"Absensi": ["Kehadiran Tidak Tercatat", "Sistem Absen Error"],
+			"Lainnya": []
+		}
+	},
+	"Manajemen (Tata Pamong, Tata Kelola, Kepemimpinan)": {
+		"departemen": "TU",
+		"sub_labels": {
+			"Administrasi": ["Pelayanan Lambat", "Proses Rumit", "Birokrasi Panjang"],
+			"Koordinasi": ["Kurang Komunikasi", "Tidak Ada Sosialisasi"],
+			"Disiplin": ["Pegawai Tidak Tepat Waktu", "Kurang Tegas"],
+			"Kepemimpinan": ["Kurang Tegas", "Tidak Responsif"],
+			"Komunikasi": ["Informasi Tidak Jelas", "Kurang Koordinasi"],
+			"Kebijakan": ["Kebijakan Tidak Tepat", "Kurang Transparan"],
+			"Pelayanan": ["Layanan Lambat", "Respon Lama"],
+			"Lainnya": []
+		}
+	},
+	"Kemahasiswaan": {
+		"departemen": "Kemahasiswaan",
+		"sub_labels": {
+			"UKM": ["Kegiatan Tidak Aktif", "Kurang Sosialisasi", "Dana Terbatas"],
+			"Kegiatan": ["Kegiatan Kurang Menarik", "Waktu Tidak Tepat", "Kurang Peserta"],
+			"Lomba": ["Informasi Lomba Terlambat", "Kurang Dukungan"],
+			"Beasiswa": ["Informasi Beasiswa Kurang", "Penyaluran Terlambat"],
+			"Organisasi": ["Struktur Tidak Jelas", "Kurang Koordinasi"],
+			"Lainnya": []
+		}
+	},
+	"Keuangan": {
+		"departemen": "Keuangan",
+		"sub_labels": {
+			"SPP": ["SPP Telat", "SPP Tidak Bisa Dibayar", "SPP Naik", "SPP Tidak Muncul"],
+			"Tagihan": ["Tagihan Ganda", "Tagihan Tidak Muncul", "Tagihan Salah"],
+			"Pembayaran": ["Kesalahan Pembayaran", "Transaksi Gagal", "Kuitansi Tidak Keluar"],
+			"Keringanan": ["Sulit Ajukan Keringanan", "Tidak Ada Bantuan Dana"],
+			"Lainnya": []
+		}
+	}
+}
